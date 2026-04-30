@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import Linguaggi from "./assets/Linguaggi";
+import './App.css'
 function App() {
   const languages = [
   {
